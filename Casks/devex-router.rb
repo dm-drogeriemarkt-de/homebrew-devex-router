@@ -2,25 +2,25 @@
 cask "devex-router" do
   binary "devex-router", target: "dxr"
 
-  version "2.6.0"
+  version "2.7.0"
 
   on_macos do
     on_arm do
-      sha256 "cb450b0efd0c3ebf25b96ff107ad45ed77f14c1b2f49af633ae620bb0f7c41de"
+      sha256 "3a7db07dd2ff841c5da577adb99ffbaf7966333ec4e31f018ddfff4bf310d435"
       url "https://github.com/dm-drogeriemarkt-de/homebrew-devex-router/releases/download/v#{version}/devex-router_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d593f8d2a451023b2a022fc986db73baeaf53d75b65049becf268ff014afd9a9"
+      sha256 "e799e27578e9b4f1fe01266d67a042c88b66df396a26d405816dc9f26a5170e7"
       url "https://github.com/dm-drogeriemarkt-de/homebrew-devex-router/releases/download/v#{version}/devex-router_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "520855f09a0853bbadcd33fc883c99af974e657d31622f72fc06ab47aa744846"
+      sha256 "08de69754d9490acfe647dfad2eb0b98fec5c50a106c018821e8d500eb52bafa"
       url "https://github.com/dm-drogeriemarkt-de/homebrew-devex-router/releases/download/v#{version}/devex-router_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0e35b3854b80b4638e5a771081e36755416fef6900ece2439774eb67dc405c4c"
+      sha256 "61bf703c0dfe06b1d888f5c6af8d97940c68840ab454a715d0ad3f0755990614"
       url "https://github.com/dm-drogeriemarkt-de/homebrew-devex-router/releases/download/v#{version}/devex-router_#{version}_linux_amd64.tar.gz"
     end
   end
